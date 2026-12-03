@@ -613,24 +613,11 @@
        "studentPrice": 1.46,
        "dishes": [
         {
-         "name": "Punajuurisosekeittoa",
+         "name": "Pinaattikeittoa",
          "diets": [
           "*",
           "A",
-          "G",
-          "ILM",
-          "L",
-          "M",
-          "Veg"
-         ]
-        },
-        {
-         "name": "Paahdettuja siemeniä",
-         "diets": [
-          "G",
-          "L",
-          "M",
-          "Veg"
+          "L"
          ]
         }
        ]
@@ -1707,5 +1694,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-03T03:47:07+00:00"
+ "updatedAt": "2026-12-03T10:10:49+00:00"
 }
