@@ -6,144 +6,6 @@
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
    "days": [
     {
-     "date": "2026-12-08",
-     "lunchTime": "10:30–14:00",
-     "meals": [
-      {
-       "category": "Kasviskeitto",
-       "priceText": "Opiskelija 1,46 € / Henkilökunta 4,59€ / Vierailija 4,59 €",
-       "studentPrice": 1.46,
-       "dishes": [
-        {
-         "name": "Bataattikeittoa",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "L"
-         ]
-        },
-        {
-         "name": "Paahdettuja siemeniä",
-         "diets": [
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Kasvislounas",
-       "priceText": "Opiskelija 1,87 € / Henkilökunta 5,03 € / Vierailija 5,03€",
-       "studentPrice": 1.87,
-       "dishes": [
-        {
-         "name": "Mausteista paputäytettä",
-         "diets": [
-          "*",
-          "A",
-          "ILM",
-          "L",
-          "M",
-          "Veg",
-          "VS"
-         ]
-        },
-        {
-         "name": "Vehnätortillat",
-         "diets": [
-          "A",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Kotiruokalounas",
-       "priceText": "Opiskelija 2,95 € / Henkilökunta 6,19 € / Vierailija 6,22 €",
-       "studentPrice": 2.95,
-       "dishes": [
-        {
-         "name": "Perinteistä jauhelihakastiketta",
-         "diets": [
-          "*",
-          "A",
-          "L",
-          "M"
-         ]
-        },
-        {
-         "name": "Keitettyjä perunoita",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Annosruoka",
-       "priceText": "Opiskelija 5,60 € / Henkilökunta 9,05 € / Vierailija 12,50 €",
-       "studentPrice": 5.6,
-       "dishes": [
-        {
-         "name": "Chicken & Chips",
-         "diets": [
-          "A",
-          "G",
-          "L",
-          "M"
-         ]
-        },
-        {
-         "name": "Appelsiini-porkkana-kurkumashotti",
-         "diets": [
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Pieni makea ihana",
-       "priceText": "Opiskelija 0,66€ / Henkilökunta 0,66 € / Vierailija 1,40 €",
-       "studentPrice": 0.66,
-       "dishes": [
-        {
-         "name": "Omena-kauramurupaistosta",
-         "diets": [
-          "A",
-          "L",
-          "M",
-          "Veg"
-         ]
-        },
-        {
-         "name": "Vegaanista vaniljakastiketta",
-         "diets": [
-          "A",
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "date": "2026-12-09",
      "lunchTime": "10:30–14:00",
      "meals": [
@@ -718,122 +580,6 @@
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
    "days": [
     {
-     "date": "2026-12-08",
-     "lunchTime": "10:30–14:00",
-     "meals": [
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk.3,10 €",
-       "studentPrice": 3.1,
-       "dishes": [
-        {
-         "name": "Tulista ja aromaattista tofucurrya - Madras Tofu",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L",
-          "M",
-          "Veg",
-          "VS"
-         ]
-        },
-        {
-         "name": "Tummaa riisiä",
-         "diets": [
-          "*",
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk. 3,10 €",
-       "studentPrice": 3.1,
-       "dishes": [
-        {
-         "name": "Fenkolilla ja basilikalla maustettua broileripastaa",
-         "diets": [
-          "*",
-          "A",
-          "L"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk. 3,10€",
-       "studentPrice": 3.1,
-       "dishes": [
-        {
-         "name": "Rapeat kalapalat",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L",
-          "M"
-         ]
-        },
-        {
-         "name": "Tartarjogurttia",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "L"
-         ]
-        },
-        {
-         "name": "Perunamuusia",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30 €",
-       "studentPrice": null,
-       "dishes": [
-        {
-         "name": "BBQ Chicken toast",
-         "diets": [
-          "A",
-          "L"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "JÄLKKÄRI",
-       "priceText": "Opisk. 1,80€",
-       "studentPrice": 1.8,
-       "dishes": [
-        {
-         "name": "Talon mokkapala",
-         "diets": [
-          "A",
-          "VL"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
      "date": "2026-12-09",
      "lunchTime": "10:30–14:00",
      "meals": [
@@ -1316,141 +1062,6 @@
    "name": "Canthia",
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistocanthia/",
    "days": [
-    {
-     "date": "2026-12-08",
-     "lunchTime": "10:30–13:30",
-     "meals": [
-      {
-       "category": "Kasviskeitto",
-       "priceText": "Op 1,46 € / Hk 4,59 € / Vieras 4,59€",
-       "studentPrice": 1.46,
-       "dishes": [
-        {
-         "name": "Yrttistä porkkanasosekeittoa",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L"
-         ]
-        },
-        {
-         "name": "Paahdettuja siemeniä",
-         "diets": [
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Kasvislounas",
-       "priceText": "Op 1,87 € / Hk 5,03€ / Vieras 5,03€",
-       "studentPrice": 1.87,
-       "dishes": [
-        {
-         "name": "Tofua ja herneita mausteisessa kastikkeessa - Tofu Matar Paneer",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L",
-          "M",
-          "Veg"
-         ]
-        },
-        {
-         "name": "Tummaa riisiä",
-         "diets": [
-          "*",
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Kotiruokalounas",
-       "priceText": "Op 2,95 € / Hk 6,19€ / Vieras 6,22€",
-       "studentPrice": 2.95,
-       "dishes": [
-        {
-         "name": "Jauhelihakebakoita",
-         "diets": [
-          "A",
-          "L",
-          "M"
-         ]
-        },
-        {
-         "name": "Chili-kermaviilikastiketta",
-         "diets": [
-          "A",
-          "G",
-          "L"
-         ]
-        },
-        {
-         "name": "Paahdettua perunaa",
-         "diets": [
-          "*",
-          "G",
-          "ILM",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Keittolounas",
-       "priceText": "Op 2,95 € / Hk 6,19€ / Vieras 6,22€",
-       "studentPrice": 2.95,
-       "dishes": [
-        {
-         "name": "Täyteläistä kirjolohikeittoa",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "Pieni makea ihanuus",
-       "priceText": "Op 0,66 € / Hk 0,66€ / Vieras 1,40 €",
-       "studentPrice": 0.66,
-       "dishes": [
-        {
-         "name": "Omena-puolukkapiirakkaa",
-         "diets": [
-          "A",
-          "L",
-          "M"
-         ]
-        },
-        {
-         "name": "Kinuskikermavaahtoa",
-         "diets": [
-          "A",
-          "G",
-          "L"
-         ]
-        }
-       ]
-      }
-     ]
-    },
     {
      "date": "2026-12-09",
      "lunchTime": "10:30–13:30",
@@ -2059,19 +1670,20 @@
          ]
         },
         {
-         "name": "Porkkanalaatikkoa",
-         "diets": [
-          "A",
-          "L"
-         ]
-        },
-        {
          "name": "Perunoita",
          "diets": [
           "G",
           "L",
           "M",
           "VEG"
+         ]
+        },
+        {
+         "name": "Porkkanalatikkoa",
+         "diets": [
+          "A",
+          "G",
+          "L"
          ]
         }
        ]
@@ -2291,7 +1903,7 @@
        "studentPrice": 3.1,
        "dishes": [
         {
-         "name": "Chili con carnea",
+         "name": "Chili con carne",
          "diets": [
           "G",
           "L",
@@ -2315,9 +1927,10 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Kalaa cordon bleu",
+         "name": "Rapeita chilikalafileitä",
          "diets": [
-          "A"
+          "A",
+          "L"
          ]
         },
         {
@@ -2377,11 +1990,12 @@
        "studentPrice": 3.1,
        "dishes": [
         {
-         "name": "Lohimestarin pihvejä",
+         "name": "Lohipyöryköitä",
          "diets": [
           "A",
           "G",
-          "L"
+          "L",
+          "M"
          ]
         },
         {
@@ -2409,11 +2023,11 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Karjalanpaistia",
+         "name": "Pippurihärkää",
          "diets": [
+          "A",
           "G",
-          "L",
-          "M"
+          "L"
          ]
         },
         {
@@ -2433,8 +2047,10 @@
        "studentPrice": 3.1,
        "dishes": [
         {
-         "name": "Pinaattikeitto ja kananmuna",
+         "name": "Cashew-mustapapurisottoa",
          "diets": [
+          "A",
+          "G",
           "L"
          ]
         }
@@ -2509,11 +2125,20 @@
        "studentPrice": 3.1,
        "dishes": [
         {
-         "name": "Cashew-mustapapurisottoa",
+         "name": "Riisipuuroa",
          "diets": [
           "A",
           "G",
           "L"
+         ]
+        },
+        {
+         "name": "Luumukiisseliä",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "VEG"
          ]
         }
        ]
@@ -2545,14 +2170,6 @@
           "M",
           "VEG"
          ]
-        },
-        {
-         "name": "Kinkkukiusausta",
-         "diets": [
-          "A",
-          "G",
-          "L"
-         ]
         }
        ]
       },
@@ -2562,10 +2179,9 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Riistakäristystä",
+         "name": "Mummolan riistapyöryköitä",
          "diets": [
           "A",
-          "G",
           "L"
          ]
         },
@@ -2644,22 +2260,6 @@
           "L",
           "M",
           "VEG"
-         ]
-        },
-        {
-         "name": "Kermaista ruskeakastiketta",
-         "diets": [
-          "A",
-          "G",
-          "L"
-         ]
-        },
-        {
-         "name": "Paahdettuja jauhelihapihvejä",
-         "diets": [
-          "A",
-          "L",
-          "M"
          ]
         }
        ]
@@ -2744,5 +2344,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-08T15:28:47+00:00"
+ "updatedAt": "2026-12-09T17:54:24+00:00"
 }
