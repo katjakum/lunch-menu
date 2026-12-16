@@ -807,25 +807,14 @@
          ]
         },
         {
-         "name": "Sipulikastiketta",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L"
-         ]
-        },
-        {
-         "name": "Persiljaperunoita",
+         "name": "Valkosipulijogurttia",
          "diets": [
           "*",
           "A",
           "G",
           "ILM",
           "L",
-          "M",
-          "Veg"
+          "VS"
          ]
         }
        ]
@@ -836,19 +825,9 @@
        "studentPrice": 0.66,
        "dishes": [
         {
-         "name": "Puutarhamarja-ruismurupaistosta",
+         "name": "Puutarhamarja-ruismurupaistosta & kermavaahtoa",
          "diets": [
           "A",
-          "L",
-          "M",
-          "Veg"
-         ]
-        },
-        {
-         "name": "Vaniljakastiketta",
-         "diets": [
-          "A",
-          "G",
           "L"
          ]
         }
@@ -1498,6 +1477,21 @@
          ]
         }
        ]
+      },
+      {
+       "category": "Kasvislounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Kukkakaalicurrya",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1538,6 +1532,14 @@
          "name": "Meksikolainen beef chili - lihapataa",
          "diets": [
           "G",
+          "L",
+          "M"
+         ]
+        },
+        {
+         "name": "Paneroitua porsaanfileeleikettä",
+         "diets": [
+          "A",
           "L",
           "M"
          ]
@@ -1852,5 +1854,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-16T00:20:44+00:00"
+ "updatedAt": "2026-12-16T15:22:40+00:00"
 }
