@@ -6,11 +6,6 @@
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
    "days": [
     {
-     "date": "2026-12-23",
-     "lunchTime": null,
-     "meals": []
-    },
-    {
      "date": "2026-12-24",
      "lunchTime": null,
      "meals": []
@@ -37,11 +32,6 @@
    "name": "Tietoteknia",
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
    "days": [
-    {
-     "date": "2026-12-23",
-     "lunchTime": "10:30–14:00",
-     "meals": []
-    },
     {
      "date": "2026-12-24",
      "lunchTime": "10:30–14:00",
@@ -445,5 +435,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-23T11:27:31+00:00"
+ "updatedAt": "2026-12-24T11:27:47+00:00"
 }
