@@ -4,23 +4,7 @@
    "id": "snellmania",
    "name": "Snellmania",
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/ita-suomen-yliopistosnellmania/",
-   "days": [
-    {
-     "date": "2026-12-25",
-     "lunchTime": "10:30–13:30",
-     "meals": []
-    },
-    {
-     "date": "2026-12-26",
-     "lunchTime": null,
-     "meals": []
-    },
-    {
-     "date": "2026-12-27",
-     "lunchTime": null,
-     "meals": []
-    }
-   ]
+   "days": []
   },
   {
    "id": "tietoteknia",
@@ -28,17 +12,422 @@
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
    "days": [
     {
-     "date": "2026-12-25",
+     "date": "2026-12-28",
+     "lunchTime": "10:30–14:00",
+     "meals": [
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk.3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Currylla maustettuja kukkakaalipyöryköitä - Aloo Gobi",
+         "diets": [
+          "G",
+          "ILM",
+          "L",
+          "M",
+          "Veg",
+          "VS"
+         ]
+        },
+        {
+         "name": "Paahdettua perunaa",
+         "diets": [
+          "*",
+          "G",
+          "ILM",
+          "L",
+          "M",
+          "Veg"
+         ]
+        },
+        {
+         "name": "Ruohosipulijogurttia",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "ILM",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Chilillä maustettua jauhelihapataa",
+         "diets": [
+          "*",
+          "A",
+          "L",
+          "M"
+         ]
+        },
+        {
+         "name": "Paahdettua perunaa",
+         "diets": [
+          "*",
+          "G",
+          "ILM",
+          "L",
+          "M",
+          "Veg"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10€",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Kalapihvit  (A, L) ()",
+         "diets": []
+        },
+        {
+         "name": "Tartarjogurttia",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "L"
+         ]
+        },
+        {
+         "name": "Paahdettua perunaa",
+         "diets": [
+          "*",
+          "G",
+          "ILM",
+          "L",
+          "M",
+          "Veg"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "JÄLKKÄRI",
+       "priceText": "Opisk. 1,80€",
+       "studentPrice": 1.8,
+       "dishes": [
+        {
+         "name": "Vaahtokarkkirahkaa & kinuskia",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-12-29",
+     "lunchTime": "10:30–14:00",
+     "meals": [
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk.3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Linssi-kasvislasagnea",
+         "diets": [
+          "*",
+          "A",
+          "ILM",
+          "L",
+          "M",
+          "Veg"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Broileria currykastikkeessa",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "L"
+         ]
+        },
+        {
+         "name": "Tummaa riisiä",
+         "diets": [
+          "*",
+          "G",
+          "L",
+          "M",
+          "Veg"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10€",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Jauhelihakebakoita",
+         "diets": [
+          "A",
+          "L",
+          "M"
+         ]
+        },
+        {
+         "name": "Paahdettua perunaa",
+         "diets": [
+          "*",
+          "G",
+          "ILM",
+          "L",
+          "M",
+          "Veg"
+         ]
+        },
+        {
+         "name": "Chili-kermaviilikastiketta",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "JÄLKKÄRI",
+       "priceText": "Opisk. 1,80€",
+       "studentPrice": 1.8,
+       "dishes": [
+        {
+         "name": "Omenakiisseliä",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "Veg"
+         ]
+        },
+        {
+         "name": "Kanelikermavaahtoa",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-12-30",
+     "lunchTime": "10:30–14:00",
+     "meals": [
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk.3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Tofua vihreässä currykastikkeessa - Luomutofu Green Curry",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "ILM",
+          "L",
+          "M",
+          "Veg",
+          "VS"
+         ]
+        },
+        {
+         "name": "Tummaa riisiä",
+         "diets": [
+          "*",
+          "G",
+          "L",
+          "M",
+          "Veg"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Lohilaatikkoa",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "ILM",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10€",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Jauheliha-pastavuokaa",
+         "diets": [
+          "*",
+          "A",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "JÄLKKÄRI",
+       "priceText": "Opisk. 1,80€",
+       "studentPrice": 1.8,
+       "dishes": [
+        {
+         "name": "Marjapiirakkaa",
+         "diets": [
+          "A",
+          "L",
+          "M"
+         ]
+        },
+        {
+         "name": "Vaniljakastiketta",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2026-12-31",
+     "lunchTime": "10:30–14:00",
+     "meals": [
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk.3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Pennepastaa, vuohenjuustoa ja tomaattia",
+         "diets": [
+          "*",
+          "A",
+          "ILM",
+          "L",
+          "VS"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Pekoni-juustokuorrutettua uunimakkaraa",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        },
+        {
+         "name": "Perunamuusia",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "ILM",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "LOUNAS BUFFA",
+       "priceText": "13,30€ / opisk. 3,10€",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Tandoorikanaa jogurttikastikkeessa",
+         "diets": [
+          "*",
+          "A",
+          "G",
+          "L"
+         ]
+        },
+        {
+         "name": "Tummaa riisiä",
+         "diets": [
+          "*",
+          "G",
+          "L",
+          "M",
+          "Veg"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "JÄLKKÄRI",
+       "priceText": "Opisk. 1,80€",
+       "studentPrice": 1.8,
+       "dishes": [
+        {
+         "name": "Valkosuklaamoussea",
+         "diets": [
+          "A",
+          "G"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-01-01",
      "lunchTime": "10:30–14:00",
      "meals": []
     },
     {
-     "date": "2026-12-26",
+     "date": "2027-01-02",
      "lunchTime": null,
      "meals": []
     },
     {
-     "date": "2026-12-27",
+     "date": "2027-01-03",
      "lunchTime": null,
      "meals": []
     }
@@ -186,12 +575,11 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Mausteista porsaanniskaa (G, L, M) Cheddarmoussea (A, G) Mausteisia lohkoperunoita",
+         "name": "Riisikebab (A, G, L, M) Valkosipulijogurttia",
          "diets": [
+          "A",
           "G",
-          "L",
-          "M",
-          "VEG"
+          "L"
          ]
         }
        ]
@@ -238,11 +626,12 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Riisikebab (A, G, L, M) Valkosipulijogurttia",
+         "name": "Mausteinen porsaankylki (G, L, M) Cheddarmoussea (A, G) Mausteisia lohkoperunoita",
          "diets": [
-          "A",
           "G",
-          "L"
+          "L",
+          "M",
+          "VEG"
          ]
         }
        ]
@@ -264,9 +653,117 @@
        ]
       }
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "lunchTime": "10.00–13.30",
+     "meals": [
+      {
+       "category": "Kotiruokalounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Makkarapihvejä (A, G, L) Perunoita (G, L, M, VEG) Remouladea",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Makumatka",
+       "priceText": "Opiskelija 5,90 € / täysi 12,50 €",
+       "studentPrice": 5.9,
+       "dishes": [
+        {
+         "name": "Creamy chicken piccata - kermaista sitruunakanaa (A, G, L) Riisiä",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Kasvislounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Pestolla maustettua tomaattikeittoa (A, G, L) Raejuustoa (A, G, L) Basilika-tomaattikeittoa",
+         "diets": [
+          "A",
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-01-02",
+     "lunchTime": "10.00–13.30",
+     "meals": [
+      {
+       "category": "Kotiruokalounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Jauhelihapyörykät (G omalinja) (A, L, M) Perunoita (G, L, M, VEG) Kermainen ruskeakastike( M omalinja)",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Makumatka",
+       "priceText": "Opiskelija 5,90 € / täysi 12,50 €",
+       "studentPrice": 5.9,
+       "dishes": [
+        {
+         "name": "Lohkoperunoita (G, L, M, VEG) Lehtipersiljaa",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Kasvislounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Herkkusieni-parsarisottoa",
+         "diets": [
+          "A",
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   }
  ],
- "updatedAt": "2026-12-25T15:40:22+00:00"
+ "updatedAt": "2026-12-28T13:03:05+00:00"
 }
