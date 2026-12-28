@@ -679,8 +679,9 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Creamy chicken piccata - kermaista sitruunakanaa (A, G, L) Riisiä",
+         "name": "Creamy chicken piccata - kermaista sitruunakanaa (A, G, L) Lime-kasvisriisiä",
          "diets": [
+          "A",
           "G",
           "L",
           "M",
@@ -733,7 +734,7 @@
        "studentPrice": 5.9,
        "dishes": [
         {
-         "name": "Lohkoperunoita (G, L, M, VEG) Lehtipersiljaa",
+         "name": "Kebabtortillat Bistro (A, L) Riisiä",
          "diets": [
           "G",
           "L",
@@ -765,5 +766,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-28T13:03:05+00:00"
+ "updatedAt": "2026-12-28T18:56:56+00:00"
 }
