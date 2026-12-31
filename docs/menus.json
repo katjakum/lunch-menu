@@ -12,91 +12,12 @@
    "url": "https://www.compass-group.fi/ravintolat-ja-ruokalistat/foodco/kaupungit/kuopio/tietoteknia/",
    "days": [
     {
-     "date": "2026-12-30",
-     "lunchTime": "10:30–14:00",
-     "meals": [
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk.3,10 €",
-       "studentPrice": 3.1,
-       "dishes": [
-        {
-         "name": "Tofua vihreässä currykastikkeessa - Luomutofu Green Curry",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L",
-          "M",
-          "Veg",
-          "VS"
-         ]
-        },
-        {
-         "name": "Tummaa riisiä",
-         "diets": [
-          "*",
-          "G",
-          "L",
-          "M",
-          "Veg"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk. 3,10 €",
-       "studentPrice": 3.1,
-       "dishes": [
-        {
-         "name": "Lohilaatikkoa",
-         "diets": [
-          "*",
-          "A",
-          "G",
-          "ILM",
-          "L"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk. 3,10€",
-       "studentPrice": 3.1,
-       "dishes": [
-        {
-         "name": "Jauheliha-pastavuokaa",
-         "diets": [
-          "*",
-          "A",
-          "L"
-         ]
-        }
-       ]
-      },
-      {
-       "category": "JÄLKKÄRI",
-       "priceText": "Opisk. 1,80€",
-       "studentPrice": 1.8,
-       "dishes": [
-        {
-         "name": "Joulutorttu (A,L) ()",
-         "diets": []
-        }
-       ]
-      }
-     ]
-    },
-    {
      "date": "2026-12-31",
      "lunchTime": "10:30–14:00",
      "meals": [
       {
        "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk.3,10 €",
+       "priceText": "13,50€ / opisk.3,10 €",
        "studentPrice": 3.1,
        "dishes": [
         {
@@ -113,7 +34,7 @@
       },
       {
        "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk. 3,10 €",
+       "priceText": "13,50€ / opisk. 3,10 €",
        "studentPrice": 3.1,
        "dishes": [
         {
@@ -138,7 +59,7 @@
       },
       {
        "category": "LOUNAS BUFFA",
-       "priceText": "13,30€ / opisk. 3,10€",
+       "priceText": "13,50€ / opisk. 3,10€",
        "studentPrice": 3.1,
        "dishes": [
         {
@@ -404,7 +325,7 @@
        "studentPrice": 3.1,
        "dishes": [
         {
-         "name": "Kasvispihvejä (A, G, L) Sitruuna-jogurttikastiketta (A, G, L) Perunoita",
+         "name": "Kasvispihvit (sis.selleri,kananmuna) (A, G, L) Sitruuna-jogurttikastiketta (A, G, L) Perunoita",
          "diets": [
           "G",
           "L",
@@ -525,9 +446,8 @@
       }
      ]
     }
-   ],
-   "stale": true
+   ]
   }
  ],
- "updatedAt": "2026-12-30T16:01:19+00:00"
+ "updatedAt": "2026-12-31T12:17:18+00:00"
 }
