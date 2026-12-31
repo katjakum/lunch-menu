@@ -338,7 +338,109 @@
      ]
     },
     {
-     "date": "2027-01-01",
+     "date": "2027-01-04",
+     "lunchTime": "10.00–13.30",
+     "meals": [
+      {
+       "category": "Kotiruokalounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Aurajuusto-ananaskanaa (A, G, L) Riisiä",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Makumatka",
+       "priceText": "Opiskelija 5,90 € / täysi 12,50 €",
+       "studentPrice": 5.9,
+       "dishes": [
+        {
+         "name": "Rapeita kalaleikkeitä (A) Perunamuusia (A, G, L) Ruohosipuli-kermaviilikastiketta (A, G, L) Tilliä (G, L, M, VEG) Sitruunaa",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Kasvislounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Falafelpihvejä (G, L, M, VEG) Perunoita (G, L, M, VEG) Ruohosipuli-kermaviilikastiketta",
+         "diets": [
+          "A",
+          "G",
+          "L"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-01-05",
+     "lunchTime": "10.00–13.30",
+     "meals": [
+      {
+       "category": "Kotiruokalounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Savulohilasagnette",
+         "diets": [
+          "L"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Makumatka",
+       "priceText": "Opiskelija 5,90 € / täysi 12,50 €",
+       "studentPrice": 5.9,
+       "dishes": [
+        {
+         "name": "Possunniskaa Alabaman tyyliin (A, G, L, M) Aurajuustoperunoita (A, G, L) Maissitähkä (G, L, M, VEG) Lehtipersiljaa",
+         "diets": [
+          "G",
+          "L",
+          "M",
+          "VEG"
+         ]
+        }
+       ]
+      },
+      {
+       "category": "Kasvislounas",
+       "priceText": "Opiskelija 3,10 € / täysi 12,50 €",
+       "studentPrice": 3.1,
+       "dishes": [
+        {
+         "name": "Pinaattikeittoa ja kananmunia",
+         "diets": [
+          "A",
+          "L"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-01-07",
      "lunchTime": "10.00–13.30",
      "meals": [
       {
@@ -393,7 +495,7 @@
      ]
     },
     {
-     "date": "2027-01-02",
+     "date": "2027-01-08",
      "lunchTime": "10.00–13.30",
      "meals": [
       {
@@ -449,5 +551,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-31T12:17:18+00:00"
+ "updatedAt": "2026-12-31T16:20:34+00:00"
 }
